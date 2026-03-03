@@ -1,0 +1,16 @@
+# Node dependencies
+Backend/node_modules/
+Frontend/node_modules/
+
+# Logs
+*.log
+
+# Environment files
+*.env
+
+# VSCode
+.vscode/
+Workspace.code-workspace
+
+# Build directories
+Frontend/dist/
